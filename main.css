@@ -854,7 +854,7 @@ gap: 10px;
 }
 
 .contact__form input:hover, .contact__form input:focus-within, .contact__form textarea:hover, .contact__form textarea:focus-within{
-     transform: translateY(-5px);
+     transform: translateY(-3px);
     border-color: #003b6f;
     box-shadow: 0 10px 25px rgba(0, 59, 111, 0.12); 
 }
@@ -873,6 +873,7 @@ gap: 10px;
 }
 
 .contact__form button:hover, .contact__form button:focus-within{
+    transform: scale(1.1);
     background-color: #fffdfd;
     color: #003b6f;
    cursor: pointer;
